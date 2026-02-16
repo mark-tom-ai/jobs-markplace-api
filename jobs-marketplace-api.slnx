@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/jobs-marketplace-api.Tests/jobs-marketplace-api.Tests.csproj" />
+  </Folder>
+  <Project Path="jobs-marketplace-api.csproj" />
+</Solution>

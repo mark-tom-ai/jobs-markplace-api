@@ -1,0 +1,30 @@
+@jobs_marketplace_api_HostAddress = http://localhost:5200
+
+GET {{jobs_marketplace_api_HostAddress}}/api/customers/smi?page=1&pageSize=25
+Accept: application/json
+
+###
+
+GET {{jobs_marketplace_api_HostAddress}}/api/customers/all?page=1&pageSize=25
+Accept: application/json
+
+###
+
+GET {{jobs_marketplace_api_HostAddress}}/api/contractors/all?page=1&pageSize=25
+Accept: application/json
+
+###
+
+POST {{jobs_marketplace_api_HostAddress}}/api/jobs
+Content-Type: application/json
+X-Actor-Type: Customer
+X-Actor-Id: 1
+
+{
+  "startDate": "2026-02-16T00:00:00Z",
+  "dueDate": "2026-02-25T00:00:00Z",
+  "budget": 1500,
+  "description": "Drywall patching"
+}
+
+###

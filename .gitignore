@@ -1,0 +1,54 @@
+# Build output
+**/[Bb]in/
+**/[Oo]bj/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/[Aa]rtifacts/
+**/out/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+
+# Test output and coverage
+**/TestResults/
+**/*.trx
+**/*.coverage
+**/*.coveragexml
+coverage/
+coveragereport/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment / secrets
+.env
+.env.*
+secrets.json
+
+# Generated static web assets
+obj/*/*.StaticWebAssets.xml
+obj/*/*.StaticWebAssets.cache
+obj/*/staticwebassets/
